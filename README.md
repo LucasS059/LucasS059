@@ -40,16 +40,16 @@ Sou estagiário de desenvolvimento na Wassamara e estudo Ciência da Computaçã
 ## Tecnologias
 
 <p>
-  <img src="img/tec-typescript.webp" alt="TypeScript" width="126">
-  <img src="img/tec-javascript.webp" alt="JavaScript" width="126">
-  <img src="img/tec-react.webp" alt="React" width="126">
-  <img src="img/tec-nextjs.webp" alt="Next.js" width="126">
-  <img src="img/tec-nodejs.webp" alt="Node.js" width="126">
-  <img src="img/tec-csharp.webp" alt="C#" width="126">
-  <img src="img/tec-net.webp" alt=".NET" width="126">
-  <img src="img/tec-postgresql.webp" alt="PostgreSQL" width="126">
-  <img src="img/tec-docker.webp" alt="Docker" width="126">
-  <img src="img/tec-aws.webp" alt="AWS" width="126">
-  <img src="img/tec-linux.webp" alt="Linux" width="126">
-  <img src="img/tec-githubactions.webp" alt="GitHub Actions" width="126">
+  <img src="img/tec-typescript.webp" alt="TypeScript" width="136">
+  <img src="img/tec-javascript.webp" alt="JavaScript" width="136">
+  <img src="img/tec-react.webp" alt="React" width="136">
+  <img src="img/tec-nextjs.webp" alt="Next.js" width="136">
+  <img src="img/tec-nodejs.webp" alt="Node.js" width="136">
+  <img src="img/tec-csharp.webp" alt="C#" width="136">
+  <img src="img/tec-net.webp" alt=".NET" width="136">
+  <img src="img/tec-postgresql.webp" alt="PostgreSQL" width="136">
+  <img src="img/tec-docker.webp" alt="Docker" width="136">
+  <img src="img/tec-aws.webp" alt="AWS" width="136">
+  <img src="img/tec-linux.webp" alt="Linux" width="136">
+  <img src="img/tec-githubactions.webp" alt="GitHub Actions" width="136">
 </p>
